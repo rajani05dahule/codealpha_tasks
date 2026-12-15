@@ -1,0 +1,269 @@
+{
+  "faqs": [
+    {
+      "question": "What is Python?",
+      "answer": "Python is a popular programming language known for readable syntax. People use it to build websites, automate tasks, analyze data, and create AI applications.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What is a variable in Python?",
+      "answer": "A variable is a name that refers to a value. For example, writing age = 20 stores the number 20 under the name age.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What are Python data types?",
+      "answer": "Data types describe what kind of value is stored. Common built-in types include int for whole numbers, float for decimal numbers, str for text, and bool for True or False values.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "How do I create a list in Python?",
+      "answer": "Place values inside square brackets, separated by commas. For example, fruits = [\"apple\", \"banana\"] creates a list that can store multiple values in order.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What is a dictionary in Python?",
+      "answer": "A dictionary stores values under unique keys. For example, student = {\"name\": \"Asha\", \"age\": 18} lets you look up the name using student[\"name\"].",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What does a Python for loop do?",
+      "answer": "A for loop repeats a block of code for each item in a sequence. It is useful when you want to process every item in a list or repeat an action a known number of times.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What is a function in Python?",
+      "answer": "A function is a reusable block of code that performs a task. Define one with def, give it a name, and call that name whenever you need to run the task.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What is the difference between a Python list and a tuple?",
+      "answer": "Both lists and tuples hold ordered values. A list can be changed after it is created, while a tuple is intended to remain fixed.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "How do I handle errors in Python?",
+      "answer": "Use a try and except block around code that might fail. Put the recovery or helpful message in except, and catch a specific exception when you know which error to expect.",
+      "category": "Python Programming"
+    },
+    {
+      "question": "What is artificial intelligence?",
+      "answer": "Artificial intelligence, or AI, is the field of building computer systems that perform tasks associated with human intelligence, such as understanding language, recognizing images, or making recommendations.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "How is AI different from ordinary computer programming?",
+      "answer": "In ordinary programming, developers usually write explicit rules for each behavior. Many AI systems instead use examples or other data to learn patterns and produce useful outputs.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is an AI model?",
+      "answer": "An AI model is a program whose behavior is based on learned patterns or defined knowledge. It takes input, processes it, and produces an output such as a prediction or classification.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is narrow AI?",
+      "answer": "Narrow AI is designed for a limited task or set of related tasks, such as translating text or recognizing objects. It does not have general human-like understanding across every subject.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is generative AI?",
+      "answer": "Generative AI creates new content, such as text, images, audio, or code, based on patterns learned from data. Its results should be checked because they can be inaccurate.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is an AI agent?",
+      "answer": "An AI agent is a system that observes information, chooses actions, and works toward a goal. A simple example is a game-playing program that selects moves based on the current game state.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "Why can an AI system be biased?",
+      "answer": "An AI system can reflect bias when its training examples are incomplete, unbalanced, or contain unfair patterns. Reviewing data and testing results across different groups can help identify problems.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is computer vision?",
+      "answer": "Computer vision is an area of AI that helps computers interpret images and video. Tasks include identifying objects, reading text in pictures, and detecting visual patterns.",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "Machine learning is a branch of AI in which a computer learns patterns from examples or data to make predictions or decisions, rather than relying only on hand-written rules.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is supervised learning?",
+      "answer": "Supervised learning trains a model using examples that include the correct answer, called a label. The model learns to predict labels for new examples.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is unsupervised learning?",
+      "answer": "Unsupervised learning looks for patterns in data that has no provided answer labels. For example, it can group similar customer records together.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is reinforcement learning?",
+      "answer": "Reinforcement learning trains an agent to choose actions by giving it rewards or penalties based on the outcomes. Over time, the agent learns which actions tend to work well.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is a feature in machine learning?",
+      "answer": "A feature is an input value used by a model to make a prediction. For a house-price model, examples of features might include the number of bedrooms and the house's floor area.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is a label in a machine-learning dataset?",
+      "answer": "A label is the correct outcome associated with a training example in supervised learning. In a spam detector, the label could be spam or not spam.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is overfitting?",
+      "answer": "Overfitting happens when a model memorizes details of its training examples instead of learning patterns that generalize. It may perform well on training data but poorly on new data.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "Why should a dataset be split into training and test sets?",
+      "answer": "The training set is used to teach the model, while the separate test set estimates how well it works on examples it has not seen. This gives a more realistic evaluation.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is classification in machine learning?",
+      "answer": "Classification is a task where a model chooses a category for an input. Examples include sorting an email into spam or not spam and identifying an animal in a photograph.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is regression in machine learning?",
+      "answer": "Regression is a task where a model predicts a numeric value. For example, a regression model might estimate a home's sale price from its features.",
+      "category": "Machine Learning"
+    },
+    {
+      "question": "What is natural language processing?",
+      "answer": "Natural language processing, or NLP, is a field that helps computers work with human language. Common applications include text search, translation, and sentiment analysis.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is NLP?",
+      "answer": "Natural Language Processing (NLP) is a field of Artificial Intelligence that helps computers understand, interpret, and process human language. Applications include chatbots, language translation, and sentiment analysis.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is tokenization in NLP?",
+      "answer": "Tokenization divides text into smaller units called tokens. Depending on the task, tokens can be words, parts of words, or individual characters.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What are stop words in text processing?",
+      "answer": "Stop words are common words, such as \"the\" or \"is,\" that some text-processing tasks remove because they may add little useful information. Whether to remove them depends on the task.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is stemming?",
+      "answer": "Stemming reduces related words to a shortened base form using simple rules. For example, a stemmer may map \"playing\" and \"played\" to \"play,\" though the result is not always a real word.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is lemmatization?",
+      "answer": "Lemmatization maps a word to its dictionary form using language knowledge. For example, it can map \"better\" to \"good\" when the context supports that meaning.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is sentiment analysis?",
+      "answer": "Sentiment analysis estimates the opinion or emotion expressed in text, often by labeling it positive, negative, or neutral. It can help summarize feedback but may miss sarcasm or context.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is text classification?",
+      "answer": "Text classification assigns one or more categories to a text. Examples include labeling a support message by topic or sorting a news article into a subject area.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is named entity recognition?",
+      "answer": "Named entity recognition finds and labels items in text such as people's names, organizations, locations, and dates. It is often shortened to NER.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is TF-IDF in text analysis?",
+      "answer": "TF-IDF gives a numeric weight to a word based on how often it appears in a document and how uncommon it is across a collection of documents. It can help represent text for search or similarity tasks.",
+      "category": "Natural Language Processing"
+    },
+    {
+      "question": "What is data science?",
+      "answer": "Data science combines methods from statistics, computing, and subject knowledge to study data and answer questions. It often includes collecting, cleaning, analyzing, and explaining data.",
+      "category": "Data Science"
+    },
+    {
+      "question": "Why does data cleaning matter?",
+      "answer": "Data cleaning addresses issues such as missing values, inconsistent formats, and duplicate records. Cleaner data makes analysis more reliable and easier to interpret.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is exploratory data analysis?",
+      "answer": "Exploratory data analysis, or EDA, is the early examination of a dataset using summaries and visualizations. It helps reveal patterns, unusual values, and questions worth investigating.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is a dataset?",
+      "answer": "A dataset is an organized collection of related information. It may be stored as a table, where rows represent examples and columns describe their properties.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is the difference between structured and unstructured data?",
+      "answer": "Structured data follows a consistent format, such as rows and columns in a table. Unstructured data, such as free-form text, images, or audio, does not fit neatly into that kind of table.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is a data visualization?",
+      "answer": "A data visualization presents information graphically, for example as a chart or map. A clear visualization can make comparisons and trends easier to understand.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is a data scientist?",
+      "answer": "A data scientist uses programming, statistics, and knowledge of a subject area to investigate data and communicate findings. The exact work varies between organizations.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is a missing value in a dataset?",
+      "answer": "A missing value is a field for which no value was recorded. Depending on why it is missing and how much is missing, an analyst may leave it out, fill it carefully, or investigate the cause.",
+      "category": "Data Science"
+    },
+    {
+      "question": "What is an algorithm?",
+      "answer": "An algorithm is a defined sequence of steps for solving a problem or completing a task. A recipe is a familiar everyday example of step-by-step instructions.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is a data structure?",
+      "answer": "A data structure is a way of organizing information so a program can use it effectively. Lists, dictionaries, queues, and trees are examples.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What does debugging mean?",
+      "answer": "Debugging is the process of finding and correcting problems in a program. Developers often reproduce the issue, inspect the code and values, then test the fix.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is a database?",
+      "answer": "A database is an organized place to store and manage information so it can be searched, updated, and retrieved. Many applications use databases to keep track of their data.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is an operating system?",
+      "answer": "An operating system is software that manages a computer's hardware and provides common services for applications. Windows, macOS, and Linux are examples.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is an API?",
+      "answer": "An application programming interface, or API, is a defined way for software components to request information or services from one another.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is version control?",
+      "answer": "Version control records changes to files over time. It helps developers review earlier versions, work together, and understand how a project changed.",
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "question": "What is the difference between RAM and storage?",
+      "answer": "RAM is fast, temporary working memory used while programs run; its contents are normally lost when the computer turns off. Storage keeps files and programs for later use, even after shutdown.",
+      "category": "Computer Science Fundamentals"
+    }
+  ]
+}
