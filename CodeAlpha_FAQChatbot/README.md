@@ -54,7 +54,7 @@ CodeAlpha_FAQChatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rajani05dahule/codealpha_tasks.git
 ```
 
 ### 2. Navigate to the project folder
@@ -134,3 +134,11 @@ Developed as part of the CodeAlpha AI Internship.
 - Add multilingual support.
 - Improve response accuracy.
 - Add more automated test cases.
+
+## Application Screenshots
+
+### Chatbot Home Page
+![Chatbot Home Page](screenshots/chatbot-home.png)
+
+### Chatbot Response
+![Chatbot Response](screenshots/chatbot-response.png)
